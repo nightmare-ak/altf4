@@ -54,7 +54,6 @@ export async function verifyWithGemini(
     config: {
       systemInstruction,
       responseMimeType: "application/json",
-      tools: [{ googleSearch: {} }],
       responseSchema: {
         type: Type.OBJECT,
         properties: {
